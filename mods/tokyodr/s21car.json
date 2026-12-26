@@ -1,0 +1,135 @@
+{
+ "name": "tokyodr",
+ "grafts": [
+  {
+   "file": "levels.rpf",
+   "archive": "3a60648d1eaddf1e",
+   "name": "fb48ac84ca1248d6",
+   "ty": 3,
+   "like": "77d8238388ee1bad",
+   "h32": 3184918810,
+   "virt": 524304,
+   "path": "tokyodr_hi.zft"
+  },
+  {
+   "file": "levels.rpf",
+   "archive": "3a60648d1eaddf1e",
+   "name": "98d2474b0ef04a65",
+   "ty": 3,
+   "like": "49b9b7eb89d12d2f",
+   "h32": 1747980408,
+   "virt": 589840,
+   "path": "tokyodr_mid.zft"
+  },
+  {
+   "file": "levels.rpf",
+   "archive": "3a60648d1eaddf1e",
+   "name": "4288e1b7d784ff94",
+   "ty": 3,
+   "like": "2c2aed8cdc208c27",
+   "h32": 495495833,
+   "virt": 524304,
+   "path": "tokyodr.zft"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "a945a0dc6b17a6d3",
+   "ty": 11,
+   "like": "d459a246b7c6173c",
+   "h32": 1155752107,
+   "virt": 196608,
+   "path": "vehicleinfo.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "06bcd57472bbe31a",
+   "ty": 11,
+   "like": "1d76ffea4211f01e",
+   "h32": 1279307688,
+   "virt": 17840,
+   "path": "handlinginfo.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "058903ab1506f6d8",
+   "ty": 11,
+   "like": "1e01574559ff4b88",
+   "h32": 1433225384,
+   "virt": 3248,
+   "path": "lights.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "088d139d0fddaa76",
+   "ty": 11,
+   "like": "c386b4218874c8d9",
+   "h32": 1365779137,
+   "virt": 44144,
+   "path": "hullinfo.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "3ca7e6a7f5dd0a44",
+   "ty": 11,
+   "like": "b5c678fc18d3c30f",
+   "h32": 2170877073,
+   "virt": 83936,
+   "path": "vehicleinfostr.s21diff"
+  },
+  {
+   "file": "pack/core_bvh4/core_bvh4.rpf",
+   "archive": "d13bb6ef80f3ece0",
+   "name": "4288e1b7d784ff94",
+   "ty": 17,
+   "like": "2c2aed8cdc208c27",
+   "virt": 208,
+   "path": "rt_4288e1b7d784ff94.s21diff"
+  },
+  {
+   "file": "pack/core_bvh4/core_bvh4.rpf",
+   "archive": "d13bb6ef80f3ece0",
+   "name": "98d2474b0ef04a65",
+   "ty": 17,
+   "like": "49b9b7eb89d12d2f",
+   "virt": 544,
+   "path": "rt_98d2474b0ef04a65.s21diff"
+  },
+  {
+   "file": "pack/core_bvh4/core_bvh4.rpf",
+   "archive": "d13bb6ef80f3ece0",
+   "name": "fb48ac84ca1248d6",
+   "ty": 17,
+   "like": "77d8238388ee1bad",
+   "virt": 352,
+   "path": "rt_fb48ac84ca1248d6.s21diff"
+  },
+  {
+   "file": "data.rpf",
+   "name": "aa7997c3187b98b9",
+   "ty": 11,
+   "path": "dials.s21diff",
+   "from": "aa7997c3187b98b9"
+  }
+ ],
+ "register": "tokyodr.s21reg",
+ "parts": [
+  {
+   "kind": "models",
+   "path": "tokyodr.s21models"
+  },
+  {
+   "kind": "walk",
+   "path": "tokyodr.s21walk"
+  },
+  {
+   "kind": "tints",
+   "path": "tokyodr.s21tints"
+  }
+ ],
+ "patches": []
+}

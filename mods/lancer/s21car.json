@@ -1,0 +1,135 @@
+{
+ "name": "lancer",
+ "grafts": [
+  {
+   "file": "levels.rpf",
+   "archive": "53d561442fb2f882",
+   "name": "604e5194a1ffb7ae",
+   "ty": 3,
+   "like": "0c436f278992e7a4",
+   "h32": 1114118358,
+   "virt": 589840,
+   "path": "lancer_hi.zft"
+  },
+  {
+   "file": "levels.rpf",
+   "archive": "53d561442fb2f882",
+   "name": "472422a50f6dca8b",
+   "ty": 3,
+   "like": "ea6b8771fcdd30c2",
+   "h32": 650691058,
+   "virt": 720912,
+   "path": "lancer_mid.zft"
+  },
+  {
+   "file": "levels.rpf",
+   "archive": "53d561442fb2f882",
+   "name": "f18befaea37b67f8",
+   "ty": 3,
+   "like": "17e47fd641c94862",
+   "h32": 2662776110,
+   "virt": 983056,
+   "path": "lancer.zft"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "311108818c9fcbf1",
+   "ty": 11,
+   "like": "ce816fccdf2decf5",
+   "h32": 2644058368,
+   "virt": 196608,
+   "path": "vehicleinfo.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "8508229e0d74ec25",
+   "ty": 11,
+   "like": "b4c8b83edf7d8231",
+   "h32": 237646254,
+   "virt": 17840,
+   "path": "handlinginfo.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "9d18ac5d63287abc",
+   "ty": 11,
+   "like": "8af1cbbf1a5219ff",
+   "h32": 3633320292,
+   "virt": 2656,
+   "path": "lights.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "9d836d80aa4e2441",
+   "ty": 11,
+   "like": "c60dcc38601f17e9",
+   "h32": 1338060717,
+   "virt": 44640,
+   "path": "hullinfo.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "e84cfc1eff34d5cd",
+   "ty": 11,
+   "like": "39d8aebdbe296f06",
+   "h32": 2490215874,
+   "virt": 121184,
+   "path": "vehicleinfostr.s21diff"
+  },
+  {
+   "file": "pack/core_bvh4/core_bvh4.rpf",
+   "archive": "3c2b271bbd31e1e7",
+   "name": "604e5194a1ffb7ae",
+   "ty": 17,
+   "like": "0c436f278992e7a4",
+   "virt": 352,
+   "path": "rt_604e5194a1ffb7ae.s21diff"
+  },
+  {
+   "file": "pack/core_bvh4/core_bvh4.rpf",
+   "archive": "3c2b271bbd31e1e7",
+   "name": "f18befaea37b67f8",
+   "ty": 17,
+   "like": "17e47fd641c94862",
+   "virt": 208,
+   "path": "rt_f18befaea37b67f8.s21diff"
+  },
+  {
+   "file": "pack/core_bvh4/core_bvh4.rpf",
+   "archive": "3c2b271bbd31e1e7",
+   "name": "472422a50f6dca8b",
+   "ty": 17,
+   "like": "ea6b8771fcdd30c2",
+   "virt": 544,
+   "path": "rt_472422a50f6dca8b.s21diff"
+  },
+  {
+   "file": "data.rpf",
+   "name": "aa7997c3187b98b9",
+   "ty": 11,
+   "path": "dials.s21diff",
+   "from": "aa7997c3187b98b9"
+  }
+ ],
+ "register": "lancer.s21reg",
+ "parts": [
+  {
+   "kind": "models",
+   "path": "lancer.s21models"
+  },
+  {
+   "kind": "walk",
+   "path": "lancer.s21walk"
+  },
+  {
+   "kind": "tints",
+   "path": "lancer.s21tints"
+  }
+ ],
+ "patches": []
+}
