@@ -71,5 +71,10 @@ Sell the car first if you own it or parked it in a garage, and save. Otherwise t
 
 Help with problems, and the instructions in Portuguese, are in [README.txt](README.txt).
 
+## Re-uploading
+Please do not re-upload this mod to other websites, in full or in part, and do not sell it or put it behind paid links. Share the link to this page instead. Videos and screenshots are welcome.
+
+The GTA VI conversion, texts, pictures and spawn menu are by zVipeer. The original 3D models belong to their authors.
+
 ## Credits
 Assetto Corsa
