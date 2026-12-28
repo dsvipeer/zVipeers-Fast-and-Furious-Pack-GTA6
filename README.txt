@@ -1,6 +1,6 @@
 ZVIPEER'S FAST AND FURIOUS PACK - add-on cars for GTA VI
 by zVipeer
-Version 1.0
+Version 1.1
 
 (Portugues mais abaixo)
 
@@ -32,6 +32,7 @@ INSTALL
 2. Install s21carloader if you do not have it yet.
 3. Copy the "mods" folder of this download into your launcher's folder and let it merge
    and replace files when asked. It must look like this:
+      <launcher>\mods\0-zvipeer-cars.dll
       <launcher>\mods\s21carloader.dll
       <launcher>\mods\s21carloader\s21build.exe
       <launcher>\mods\andfurious.dll
@@ -39,9 +40,14 @@ INSTALL
       <launcher>\mods\lancer.dll
       <launcher>\mods\tokyodr.dll
       <launcher>\mods\andfurious\s21car.json   (and so on, a folder for each car)
-4. In the launcher's Mods tab, check that s21carloader, andfurious, tokyodrift, lancer and
-   tokyodr are on. You can turn off the cars you do not want.
+4. In the launcher's Mods tab, check that 0-zvipeer-cars, s21carloader,
+   andfurious, tokyodrift, lancer and tokyodr are on. You can turn off the cars you do not want.
 5. Start the game through the launcher. The first start takes a little longer.
+0-zvipeer-cars.dll finds your game folder and gets the cars that are on ready. All my cars
+share this one file.
+
+UPDATING
+Close the game and copy the "mods" folder over the old one. Replace the files when asked.
 
 SPAWN
 Car                     Name         Vehicle code
@@ -51,12 +57,10 @@ Mitsubishi Lancer Evo   lancer       0xF18BEFAEA37B67F8
 Volkswagen Golf Mk5     tokyodr      0x4288E1B7D784FF94
 
 WITH MY OTHER CARS
-The pack works together with my Constellation and my GT-R.
-- With my Gol G4, turn off either the Gol (golg4) or the Golf (tokyodr) in the Mods tab.
-  s21carloader has no room for both, and loads no add-on car while both are on.
-- The small golg4, conste and nissang folders in the download let those cars share the list
-  of live dials with the pack. If you install one of them after the pack, copy the pack's
-  "mods" folder once more.
+This download holds only these four cars, and it works together with my other cars. Copy their
+"mods" folders in any order. s21carloader has limited room: when not all cars that are on
+fit, the ones that fit are loaded and mods\zvipeer-cars.log names the rest. My Gol G4
+(golg4) and the Golf (tokyodr) of my Fast and Furious Pack do not fit together.
 
 OPTIONAL: SPAWN MENU (only if your mod menu does not list the cars)  [BETA]
 The folder "optional-spawner" has a small menu that spawns these cars.
@@ -79,17 +83,15 @@ If you own one of the cars or parked it in a garage, sell it and save first. Oth
 can stop on a black screen. If it happens, put the car back.
 Then delete the car's .dll and its folder from mods, for example mods\lancer.dll and
 mods\lancer.
+If you have no other car of mine: delete mods\0-zvipeer-cars.dll too.
 Spawn menu: delete scripts\fnf_spawner.luau, and fnf_config.luau and fnf_icon.png
 in scripts\lib.
 
 THEY DO NOT SHOW UP?
-- Open mods\s21carloader\s21build_sortie.txt. It says what went wrong.
-- "the game's folder is not found": create mods\s21carloader\s21carloader.ini with one line:
+- Open mods\zvipeer-cars.log. It says in plain words which cars are loaded, which are not,
+  and why.
+- The game's folder was not found: create mods\s21carloader\s21carloader.ini with one line:
       game=D:\path\to\your\game
-- "would run past the archive": the loader has no room for all your add-on cars together,
-  and then loads none of them. Turn another add-on car off in the Mods tab.
-- "an entry another car gives differently": copy the "mods" folder of this pack once more
-  and replace the files.
 - The dials stay still: another mod replaces the game's data.rpf, where the list of live
   dials is. Turn that mod off to have them.
 
@@ -134,6 +136,7 @@ INSTALACAO
 2. Instale o s21carloader, se ainda nao tiver.
 3. Copie a pasta "mods" deste download para a pasta do seu launcher e aceite mesclar
    e substituir os arquivos. Deve ficar assim:
+      <launcher>\mods\0-zvipeer-cars.dll
       <launcher>\mods\s21carloader.dll
       <launcher>\mods\s21carloader\s21build.exe
       <launcher>\mods\andfurious.dll
@@ -141,9 +144,14 @@ INSTALACAO
       <launcher>\mods\lancer.dll
       <launcher>\mods\tokyodr.dll
       <launcher>\mods\andfurious\s21car.json   (e assim por diante, uma pasta para cada carro)
-4. Na aba Mods do launcher, confira se s21carloader, andfurious, tokyodrift, lancer e tokyodr
-   estao ligados. Voce pode desligar os carros que nao quiser.
+4. Na aba Mods do launcher, confira se 0-zvipeer-cars, s21carloader, andfurious,
+   tokyodrift, lancer e tokyodr estao ligados. Voce pode desligar os carros que nao quiser.
 5. Abra o jogo pelo launcher. A primeira vez demora um pouco mais.
+O 0-zvipeer-cars.dll acha a pasta do jogo e prepara os carros que estao ligados. Todos os
+meus carros usam este mesmo arquivo.
+
+ATUALIZAR
+Feche o jogo e copie a pasta "mods" por cima da antiga. Substitua os arquivos.
 
 COMO CRIAR OS CARROS
 Carro                   Nome         Codigo do veiculo
@@ -153,12 +161,11 @@ Mitsubishi Lancer Evo   lancer       0xF18BEFAEA37B67F8
 Volkswagen Golf Mk5     tokyodr      0x4288E1B7D784FF94
 
 COM OS MEUS OUTROS CARROS
-O pack funciona junto com o meu Constellation e o meu GT-R.
-- Com o meu Gol G4, desligue o Gol (golg4) ou o Golf (tokyodr) na aba Mods. O s21carloader
-  nao tem espaco para os dois, e nao carrega nenhum carro add-on com os dois ligados.
-- As pastas pequenas golg4, conste e nissang do download servem para esses carros dividirem
-  a lista dos paineis com o pack. Se voce instalar um deles depois do pack, copie a pasta
-  "mods" do pack mais uma vez.
+Este download tem so estes quatro carros, e funciona junto com os meus outros carros. Copie as
+pastas "mods" em qualquer ordem. O s21carloader tem espaco limitado: quando nem todos os
+carros ligados cabem, os que cabem sao carregados e mods\zvipeer-cars.log diz quais ficaram
+de fora. O meu Gol G4 (golg4) e o Golf (tokyodr) do meu Fast and Furious Pack nao cabem
+juntos.
 
 OPCIONAL: MENU PARA CRIAR OS CARROS (so se o seu mod menu nao mostrar os carros)  [BETA]
 A pasta "optional-spawner" tem um menu pequeno que cria estes carros.
@@ -181,17 +188,15 @@ REMOVER
 Se voce tem um dos carros ou guardou em uma garagem, venda e salve antes. Senao esse save pode
 parar em uma tela preta. Se acontecer, coloque o carro de volta.
 Depois apague o .dll e a pasta do carro em mods, por exemplo mods\lancer.dll e mods\lancer.
+Se nao tem outro carro meu: apague tambem mods\0-zvipeer-cars.dll.
 Menu: apague scripts\fnf_spawner.luau, e fnf_config.luau e fnf_icon.png em
 scripts\lib.
 
 OS CARROS NAO APARECEM?
-- Abra mods\s21carloader\s21build_sortie.txt. Ele diz o que deu errado.
-- "the game's folder is not found": crie mods\s21carloader\s21carloader.ini com uma linha:
+- Abra mods\zvipeer-cars.log. Ele diz, em ingles simples, quais carros foram carregados,
+  quais nao, e por que.
+- A pasta do jogo nao foi achada: crie mods\s21carloader\s21carloader.ini com uma linha:
       game=D:\caminho\do\seu\jogo
-- "would run past the archive": o loader nao tem espaco para todos os seus carros add-on
-  juntos, e entao nao carrega nenhum. Desligue outro carro add-on na aba Mods.
-- "an entry another car gives differently": copie a pasta "mods" deste pack mais uma vez e
-  substitua os arquivos.
 - Os ponteiros do painel nao mexem: outro mod substitui o data.rpf do jogo, onde fica a
   lista dos paineis. Desligue esse mod para eles funcionarem.
 

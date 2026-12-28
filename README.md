@@ -40,7 +40,9 @@ Single player / offline only. Made and tested on VODKA; other setups have differ
 ## Install
 1. Close the game and install s21carloader if you do not have it yet.
 2. Copy the `mods` folder of the download into your launcher's folder, let it merge and replace files when asked.
-3. In the launcher's Mods tab, check that `s21carloader`, `andfurious`, `tokyodrift`, `lancer` and `tokyodr` are on, then start the game. The first start takes a little longer.
+3. In the launcher's Mods tab, check that `0-zvipeer-cars`, `s21carloader`, `andfurious`, `tokyodrift`, `lancer` and `tokyodr` are on, then start the game. The first start takes a little longer.
+
+`0-zvipeer-cars.dll` finds your game folder and gets the cars that are on ready. All my cars share this one file. To update, copy the `mods` folder over the old one.
 
 You do not have to use all four: turn off the ones you do not want in the Mods tab.
 
@@ -52,10 +54,9 @@ You do not have to use all four: turn off the ones you do not want in the Mods t
 | Volkswagen Golf Mk5 | `tokyodr` | `0x4288E1B7D784FF94` |
 
 ## With my other cars
-The pack works together with my [Constellation](https://github.com/dsvipeer/VW-Constellation-GTA6) and [GT-R](https://github.com/dsvipeer/Nissan-GTR-R35-GTA6).
+This download holds only these four cars, and it works together with my other cars. Copy their `mods` folders in any order.
 
-- With my [Gol G4](https://github.com/dsvipeer/VW-Gol-G4-GTA6), turn off either the Gol (`golg4`) or the Golf (`tokyodr`). s21carloader has no room for both, and loads no add-on car while both are on.
-- The small `golg4`, `conste` and `nissang` folders in the download let those cars share the list of live dials with the pack. If you install one of them after the pack, copy the pack's `mods` folder once more.
+s21carloader has limited room: when not all cars that are on fit, the ones that fit are loaded and `mods/zvipeer-cars.log` names the rest. My [Gol G4](https://github.com/dsvipeer/VW-Gol-G4-GTA6) and the Golf Mk5 of my [Fast and Furious Pack](https://github.com/dsvipeer/zVipeers-Fast-and-Furious-Pack-GTA6) do not fit together.
 
 ## Optional spawn menu (beta)
 For when your mod menu does not list the cars. It needs [VISE](https://github.com/letilav0/VISE) 0.7.1 or newer with its Luau plugin.
@@ -69,7 +70,9 @@ Key already used by another mod? Change it in `scripts/lib/fnf_config.luau`. The
 ## Remove
 Sell the car first if you own it or parked it in a garage, and save. Otherwise that save can stop on a black screen until the car is put back. Then delete the car's `.dll` and its folder from `mods`.
 
-Help with problems, and the instructions in Portuguese, are in [README.txt](README.txt).
+If you have no other car of mine, delete `mods/0-zvipeer-cars.dll` too.
+
+Do they not show up? `mods/zvipeer-cars.log` says why in plain words. More help, and the instructions in Portuguese, are in [README.txt](README.txt).
 
 ## Re-uploading
 Please do not re-upload this mod to other websites, in full or in part, and do not sell it or put it behind paid links. Share the link to this page instead. Videos and screenshots are welcome.

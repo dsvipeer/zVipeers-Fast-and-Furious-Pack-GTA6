@@ -107,13 +107,6 @@
    "like": "ab9fe5e89575f8ba",
    "virt": 352,
    "path": "rt_75d50fb59d847bf0.s21diff"
-  },
-  {
-   "file": "data.rpf",
-   "name": "aa7997c3187b98b9",
-   "ty": 11,
-   "path": "dials.s21diff",
-   "from": "aa7997c3187b98b9"
   }
  ],
  "register": "andfurious.s21reg",
@@ -131,5 +124,6 @@
    "path": "andfurious.s21tints"
   }
  ],
- "patches": []
+ "patches": [],
+ "live_dials": "yes"
 }

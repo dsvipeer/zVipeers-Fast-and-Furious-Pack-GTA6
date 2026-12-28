@@ -112,7 +112,7 @@ local function spawn(car)
     end
     MODEL = car.model
     if call("STREAMING::IS_MODEL_VALID", "u64->b", MODEL) ~= true then
-        say("The car is not in the game. Check s21carloader and the Mods tab.")
+        say("The car is not in the game. mods\\zvipeer-cars.log says why.")
         return
     end
     call("STREAMING::REQUEST_MODEL", "u64->", MODEL)

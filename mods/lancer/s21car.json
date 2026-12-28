@@ -107,13 +107,6 @@
    "like": "ea6b8771fcdd30c2",
    "virt": 544,
    "path": "rt_472422a50f6dca8b.s21diff"
-  },
-  {
-   "file": "data.rpf",
-   "name": "aa7997c3187b98b9",
-   "ty": 11,
-   "path": "dials.s21diff",
-   "from": "aa7997c3187b98b9"
   }
  ],
  "register": "lancer.s21reg",
@@ -131,5 +124,6 @@
    "path": "lancer.s21tints"
   }
  ],
- "patches": []
+ "patches": [],
+ "live_dials": "yes"
 }

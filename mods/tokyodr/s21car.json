@@ -107,13 +107,6 @@
    "like": "77d8238388ee1bad",
    "virt": 352,
    "path": "rt_fb48ac84ca1248d6.s21diff"
-  },
-  {
-   "file": "data.rpf",
-   "name": "aa7997c3187b98b9",
-   "ty": 11,
-   "path": "dials.s21diff",
-   "from": "aa7997c3187b98b9"
   }
  ],
  "register": "tokyodr.s21reg",
@@ -131,5 +124,6 @@
    "path": "tokyodr.s21tints"
   }
  ],
- "patches": []
+ "patches": [],
+ "live_dials": "yes"
 }
